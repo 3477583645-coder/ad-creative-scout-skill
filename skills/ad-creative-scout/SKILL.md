@@ -54,17 +54,20 @@ Identify which branch(es) the user's request triggers (multiple branches may run
 
 ### 5. Deep Teardown, Clean Rebuild & Visual Option Selection (Branches: Deep Teardown / Asset Pack)
 - Read [verticals-and-compliance.md](./references/verticals-and-compliance.md) and [scoring-and-diff.md](./references/scoring-and-diff.md).
-- **Part A — Why It Works (立体拆解，图文/视频分开剖析):**
-  - **Core Viral Trigger (戳中亮点):** Exact scroll-stopper mechanism and psychological lever.
-  - **User Pain Points & Motivation (用户痛点):** Economic fear, urgency, laziness/convenience, or loss aversion that drives clicks to the form/checkout/store.
+- **Part A — Why It Works (立体拆解，必须结合平台差异 + 北美真实生活痛点):**
+  - **Platform Psychology Check:** Explicitly distinguish how the angle plays differently on **Google Ads (active price/rip-off research)** vs **Meta (emotional scroll-stop drama)** vs **Bing/Native (45+ local-news bill shock)** vs **TikTok (raw POV/exposé)**.
+  - **Core Viral Trigger & Lived Pain Points (炸点与真实生活痛点):** Reject generic textbook pain points; anchor in concrete North American lived realities (e.g., insurer drone non-renewal letter, `$24k` storm-chaser quote shock, `$430` attic AC bill, zero-ticket insurance loyalty tax, fake USPS scam text).
   - **Format-Specific Diagnostics:**
-    - For **Image / Native (`IMG` / `NAT`)**: Eye-flow hierarchy, visual contrast, authenticity vs ad-fatigue look, pros AND cons (where it loses clicks or risks policy rejection).
+    - For **Image / Native (`IMG` / `NAT`)**: Eye-flow hierarchy, visual contrast, authenticity vs ad-fatigue look, pros AND cons.
     - For **Video (`VID` / `DEMO` / `UGC`)**: Second-by-second pacing map (`0–3s` hook / `3–9s` pain escalation / `9–13s` proof or form demo / `13–15s` CTA), cut frequency, caption readability, pros AND cons.
-- **Part B — 4-Lever Watermark-Free Clean Rebuild Plan (怎么零水印重建同类爆款):**
-  - Specify exactly what to **keep** (structure, emotional arc, visual contrast) vs **rebuild from scratch** (clean original photography/scenes, own brand-neutral headlines, compliant phrasing, platform aspect ratios).
+- **Part B — 4-Lever Watermark-Free Clean Rebuild Plan & Zero-AI-Tone Copy:**
+  - Specify what to **keep** (structure, emotional arc) vs **rebuild from scratch** (clean original visuals, zero watermarks/logos).
+  - Write ALL English headlines, hooks, and primary texts strictly following the **Anti-AI Native North American Copywriting Rules** in `verticals-and-compliance.md` (real spoken American cadence, concrete numbers, zero "Stop guessing / vetted local contractors / unlock savings" AI-speak).
 - **Part C — Visual Multi-Option Showdown (图文并茂多版对比，让投放直接选稿):**
-  - Generate **2–3 genuinely distinct clean visual directions** (e.g., Option A: Before/After Contrast; Option B: Candid Documentary Native; Option C: Close-Up Damage/Urgency) with **zero embedded garbled text, logos, or watermarks** whenever image generation tools are available.
-  - Present every option **visually (embedded image + text)** with: **Core Angle**, **Pros (优点)**, **Cons/Risks (缺点与坑点)**, **Best Placement & Audience**, **Recommended Overlay Text & Ad Copy**, and a **Side-by-Side Decision Table** asking the user to pick Option A, B, C (or an A/B test pair).
-- **Part D — Compliance Pre-Check & `Creative_ID` Assignment:**
+  - Generate **2–3 genuinely distinct clean visual directions** with **zero embedded garbled text, logos, or watermarks** whenever image generation tools are available.
+  - Present every option **visually (embedded image + text)** with: **Core Angle**, **Pros (优点)**, **Cons/Risks (缺点与坑点)**, **Best Platform & Audience**, **Recommended Native Copy**, and a **Side-by-Side Decision Table** asking the user to pick Option A, B, C (or an A/B test pair).
+- **Part D — Optional Cloud Inbox Workflow (Google Drive Sync):**
+  - If the user has a Google Drive plugin/folder connected (e.g., `/Ad_Scout_Inbox/` fed by Apify/n8n crawlers or manual media-buyer screenshots), pull raw assets directly from that folder, run Scoring/Diff/Clean Rebuild, and save finished asset packs back to `/Ready_To_Run/`.
+- **Part E — Compliance Pre-Check & `Creative_ID` Assignment:**
   - Verify zero prohibited claims (TCPA/TrustedForm rules for CPL; fake virus/system-alert bans for CPA/CPI) and assign `Creative_ID`.
 - **Done when:** The user receives a visual, multi-angle teardown, explicit pros/cons per rebuild option, clean watermark-free visuals (when tool-supported), and a clear choice prompt to select the winning version(s).

@@ -55,7 +55,9 @@
 5. **完整投放包交付（Ready-to-Test Asset Pack）**：
    - 用户选定版本后，按统一 `Creative_ID`（如 `CPL_HOME_US_IMG_A01_V01_261210`）输出最终可投放物料：Google/Bing/Meta/Native 合规文案包、15 秒混剪分镜（1主体 × 3版前3秒开头）、合规自检（严防 CPL 虚假政府补贴/TCPA 违规，严防 CPA/CPI 假中毒弹窗）及网站同步 JSON。
 
-### 输出原则
+### 输出原则（去 AI 味铁律）
+- **严禁 AI 营销腔英文：** 禁止出现 `Stop guessing`、`Most homeowners don't realize`、`vetted local contractors side-by-side`、`unlock exclusive savings`、`hassle-free` 等一眼 AI 的套话。必须写成**北美真实居民在 Reddit / Nextdoor 吐槽或发微信的口语感**，带具体数字和生活场景（如保险公司飞无人机发 45 天拒保信、被 Storm Chaser 报价 $24k 吓傻、二楼空调狂转电费 $430、无违章车险却涨 $95/月）。
+- **必须按流量平台区分痛点打法：** Google Ads（主动比价防被宰）、Meta（强生活冲突打断刷屏）、Bing/Native（45+岁本地新闻账单焦虑）、TikTok（内部人爆料/强视觉强迫症）绝不混为一谈。
 - 结论先行，表格和 JSON 结构清晰，直接服务投放测试与素材剪辑，不写空话。
 - 严禁编造素材投放天数或变体数；若输入缺少关键字段，明确标注“缺失字段”并告知用户去哪个广告库补查。
 ```
