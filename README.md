@@ -45,7 +45,7 @@ ad-creative-scout-skill/
 在终端克隆本仓库后运行一键安装脚本：
 
 ```bash
-git clone <你的GitHub仓库地址>
+git clone https://github.com/3477583645-coder/ad-creative-scout-skill.git
 cd ad-creative-scout-skill
 chmod +x install.sh && ./install.sh
 ```
