@@ -28,6 +28,17 @@ Identify which mode(s) the user's request triggers. If the user simply names an 
 
 ## Steps
 
+### 0. Explain the End-to-End Process (Never Dump Results Blindly)
+- Always open a One-Shot Offer Pack with a concise, plain-language **Full-Process Roadmap (全流程透明拆解)** showing all 6 steps from receiving the offer to launch and weekly refresh:
+  1. **Offer 拆解与默认定调** (billing model, payout trap like repair vs replacement, geo/channel defaults)
+  2. **实时调研与标杆抓取** (which ad libraries & live web signals were checked and why)
+  3. **去噪筛爆款与隐藏趋势挖掘** (how winners are separated from short-lived junk + how non-obvious trends are surfaced)
+  4. **流行形态重分析与去水印重建** (why competitor ads cannot be copied raw and how to cleanly rebuild per platform)
+  5. **落地投放与编号追踪** (how `Creative_ID` + copy/assets hand off to media buying / Google Drive)
+  6. **每周换血迭代** (how `01_Inbox` vs `02_Archive` Diff keeps creatives fresh)
+- Clearly mark which steps the AI just completed vs where the human/media buyer steps in next.
+- **Done when:** Any reader (including a beginner) understands both the **method/workflow** and the **deliverables**.
+
 ### 1. Classify Offer & Set Smart Defaults
 - Map the offer to its billing model and vertical:
   - **CPA**: `antivirus`, `adblock`, `drive` (note Cloud Drive vs Driver Updater), `vpn`
