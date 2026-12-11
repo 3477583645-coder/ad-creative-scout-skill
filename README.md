@@ -1,8 +1,8 @@
-# Ad Creative Scout Skill v2.0 — 海外广告投放「一句话接单」情报与趋势专家
+# Ad Creative Scout Skill v2.2 — 海外广告投放「透明全流程 + 一句话接单」情报与趋势专家
 
 一套专精 **海外效果广告投放（Media Buying）** 的跨平台 AI Skill，原生支持 **Antigravity** 和 **ChatGPT（Custom GPT / Project）**。
 
-**v2.0 核心升级体验：** 以后你**只需要说一句“我刚接了一个 XX 类型的 Offer”**，AI 就会一次性自动把下面全部内容端到你面前：
+**v2.2 核心升级体验：** 以后你**只需要说一句“我刚接了一个 XX 类型的 Offer”**，AI 不会只干巴巴甩答案，也不会写成枯燥教程，而是按 **5 步一体化结构**——每一步先清晰交代**“我在干什么、有什么意义、当前真实能做到什么程度、对你有什么帮助”**，再紧跟着直接把全套实测结果端到你面前：
 1. **真实广告库实时调研 + 标杆案例库**：联网抓取/结合已验证的头部在投真广告（HomeBuddy、Modernize、Erie Home、The Zebra、EverQuote、SmarterAuto、TotalAV），附带一键直达 Google / Meta 广告库链接与放量变体信号。
 2. **主动挖掘「你没提到的当下爆火趋势」（Hidden-Trend Radar）**：不等你问，主动抓出当前正在起量的蓝海与新形态（如美区西语车险红利、TotalAV 假播客访谈视频、Google 展示广告零文字纯实拍、The Zebra 极简搜索框胶囊静态图、大规模动态地名插入等）。
 3. **结合实时调研重分析「当下流行广告形态与新版式」**：按 **Google Ads / Meta / Bing Native / TikTok** 分平台剖析为什么火、图文/视频节奏优缺点，给出零水印高质量重建方向。
