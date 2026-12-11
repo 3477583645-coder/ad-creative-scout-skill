@@ -1,6 +1,6 @@
-# ChatGPT 同步配置包 v2.2（Custom GPT / ChatGPT Project 开箱即用）
+# ChatGPT 同步配置包 v2.4（Custom GPT / ChatGPT Project 开箱即用）
 
-> 本文件用于把 `ad-creative-scout` v2.2 原封不动同步到 **ChatGPT**——实现“**过程透明（每一步在干什么、有什么意义、真实能做到什么程度、对你有什么帮助）+ 实战结果一体化输出**”。
+> 本文件用于把 `ad-creative-scout` v2.4 原封不动同步到 **ChatGPT**——实现“**资深海外效果投放专家策略（80%）+ 真实广告库标杆与 5 套可换色换字号 Figma 商业母版库（20%）**”一体化输出。
 
 ## 配置步骤（2 分钟完成）
 
@@ -40,7 +40,7 @@
 4. **第 4 步：调研后分平台重分析流行形态 + 去 AI 味北美口语重构**
    - 结合第 2 步刚看到的真广告，分拆 **Google Ads（展示图 0 文字纯实拍 + 3 步搜索短文）、Meta（实拍 POV / 假播客 / 极简搜索胶囊）、Bing Native（零文字新闻纪实图）、TikTok（第一视角实拍/揭秘）** 的优缺点与去水印重建方案。
    - 交付 **反 AI 味北美地道口语文案**（严禁 `Stop guessing`、`Most homeowners don't realize`、`vetted local contractors side-by-side`、`unlock exclusive savings` 等 AI 腔，必须像北美真人吐槽/比价，带真实数字）+ **15 秒视频逐秒节奏** + **TCPA/平台合规自检**。
-5. **第 5 步：高质感视觉重建边界、`Creative_ID` 与交付衔接**
-   - 坦诚说明视觉边界：绝不输出廉价粗糙的纯色块网页卡片；复杂房屋/建筑避免纯 AI 硬画变形（优先无版权真实摄影或浅景深虚化，复杂平面走 Figma/Canva 母版）；任何生图必须过 **4 项质检（建筑直线不变形 / 手指自然 / 英文数字零错误 / 光影真实）**。
+5. **第 5 步：高质感视觉重建边界、Figma 母版库、`Creative_ID` 与交付衔接**
+   - 坦诚说明视觉边界：绝不输出廉价粗糙的纯色块网页卡片；复杂房屋/建筑避免纯 AI 硬画变形（优先无版权真实摄影或浅景深虚化）；静态图文优先引导套用团队已建好的 **5 套 Figma 商业级可换字母版**（`https://www.figma.com/design/aTMRAGN1mxozeZGu7PxEs1`，内置 `Ad Master Tokens` 14 色 + 6 字号变量：`Master_01` 极简搜索框、`Master_02` 盾牌大促、`Master_03` 前后对比、`Master_04` 邮编测算弹窗、`Master_05` Google 展示宽图）；任何生图必须过 **4 项质检（建筑直线不变形 / 手指自然 / 英文数字零错误 / 光影真实）**。
    - 分配统一 `Creative_ID`，并给出 2–3 个清晰的下一步落地点菜选项（对接真实落地页 / 选定单一渠道出测试包 / 同步云盘）。
 ```

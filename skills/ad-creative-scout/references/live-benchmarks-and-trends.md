@@ -78,3 +78,27 @@ Whenever scouting ANY offer, proactively check and report at least **2–3 hidde
   2. **Anatomy check:** Hands, fingers, faces, and proportions look completely natural.
   3. **Typography check:** Zero misspellings, zero garbled glyphs, exact pricing/numbers.
   4. **Lighting & realism check:** Consistent shadows, natural grain, zero plastic CGI sheen.
+
+---
+
+## 5. Reusable Commercial-Grade Figma Ad Master Library (Ready to Swap in 10s)
+
+All 5 verified 1:1 commercial ad masters are built in **Figma** with Auto Layout, Text Styles, Effect Styles, and **Local Variables (`Ad Master Tokens`)** so media buyers & designers can globally change **colors (14 tokens)** and **font sizes (6 tokens)** or swap photos/copy in seconds without breaking layout:
+
+- **Figma Master File:** `https://www.figma.com/design/aTMRAGN1mxozeZGu7PxEs1` (`Overseas Ad Master Templates (CPA / CPL / CPI)`)
+- **Editable Variable Collection (`Ad Master Tokens`):**
+  - **14 Color Tokens:** `bg/dark-studio`, `bg/promo-light`, `bg/surface-card`, `bg/surface-muted`, `brand/primary`, `brand/primary-hover`, `brand/accent-urgent`, `brand/accent-promo`, `brand/accent-dark`, `brand/trust-green`, `text/primary-dark`, `text/secondary-dark`, `text/primary-light`, `text/muted-light`
+  - **6 Font-Size Tokens:** `font-size/display-xl` (`76`), `font-size/display-lg` (`56`), `font-size/heading-md` (`40`), `font-size/body-lg` (`28`), `font-size/cta` (`26`), `font-size/badge` (`21`)
+
+| Master Component | Size | Node ID | Best Verticals & Channels | Benchmark Inspiration |
+|---|---|---|---|---|
+| `Master_01 / SearchPill_Minimal` | `1080×1080` | `3:2` | CPL Auto Insurance / Finance / SaaS (Meta, Google Display) | The Zebra (`CR13216875002822918145`) — dark studio prop + search pill + cursor + 3-word punchline |
+| `Master_02 / CyberPromo_Shield` | `1080×1080` | `3:17` | CPA Antivirus / VPN / Adblock / Drive (Meta, GDN Retargeting) | TotalAV (`CR05306321180972548097`) — editorial blush bg + shield badge + crimson deal hero card + full-width CTA bar |
+| `Master_03 / BeforeAfter_Split` | `1080×1080` | `3:43` | CPL Home Services — Roofing / Windows / Remodeling (Meta, Native) | High-contrast split roof photo + top/bottom scrims + auto-layout BEFORE/AFTER pills + ZIP rate CTA |
+| `Master_04 / ZipQuote_Estimator` | `1080×1080` | `3:58` | CPL Home Services & Auto Insurance High-Intent Lead Forms (Meta, GDN) | Candid blurred inspection backdrop + elevated white 3-step estimator modal + ZIP `75001` input + 5-star trust bar |
+| `Master_05 / GoogleDisplay_Wide` | `1200×628` | `3:81` | Google Display / RDA / Bing & Native Editorial (All CPL/CPA) | Modernize & HomeBuddy — left 630px zero-text real job-site photo + right 3-step micro-copy & clean CTA |
+
+**Quick Team Workflow (10-Second Adaptation):**
+1. Duplicate the matching Master Component (`Option + Drag` or create an Instance) for your new offer.
+2. Open **Right Sidebar → Local Variables → `Ad Master Tokens`** to tweak any brand color or font size globally (or override individual text layers directly — Auto Layout keeps spacing intact).
+3. Double-click the `Image_Slot_*` layer → `Fill` → drop in your clean, watermark-free photo (real photography or 4-Point QC passed shot) and export `PNG` / `JPG` at `1x` (`1080×1080` or `1200×628`).

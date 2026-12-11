@@ -1,13 +1,15 @@
-# Ad Creative Scout Skill v2.2 — 海外广告投放「透明全流程 + 一句话接单」情报与趋势专家
+# Ad Creative Scout Skill v2.4 — 海外广告投放资深专家 + 5 套商业级 Figma 母版库
 
 一套专精 **海外效果广告投放（Media Buying）** 的跨平台 AI Skill，原生支持 **Antigravity** 和 **ChatGPT（Custom GPT / Project）**。
 
-**v2.2 核心升级体验：** 以后你**只需要说一句“我刚接了一个 XX 类型的 Offer”**，AI 不会只干巴巴甩答案，也不会写成枯燥教程，而是按 **5 步一体化结构**——每一步先清晰交代**“我在干什么、有什么意义、当前真实能做到什么程度、对你有什么帮助”**，再紧跟着直接把全套实测结果端到你面前：
+**v2.4 核心升级体验：** 以后你**只需要说一句“我刚接了一个 XX 类型的 Offer”**，AI 以 10 年资深海外投放策略专家的身份输出（**80% 投放策略与可落地执行方案 + 20% 广告库溯源**），按 **5 步一体化结构**——每一步先清晰交代**“我在干什么、有什么意义、当前真实能做到什么程度、对你有什么帮助”**，再紧跟着把全套实测结果端到你面前：
 1. **真实广告库实时调研 + 标杆案例库**：联网抓取/结合已验证的头部在投真广告（HomeBuddy、Modernize、Erie Home、The Zebra、EverQuote、SmarterAuto、TotalAV），附带一键直达 Google / Meta 广告库链接与放量变体信号。
 2. **主动挖掘「你没提到的当下爆火趋势」（Hidden-Trend Radar）**：不等你问，主动抓出当前正在起量的蓝海与新形态（如美区西语车险红利、TotalAV 假播客访谈视频、Google 展示广告零文字纯实拍、The Zebra 极简搜索框胶囊静态图、大规模动态地名插入等）。
-3. **结合实时调研重分析「当下流行广告形态与新版式」**：按 **Google Ads / Meta / Bing Native / TikTok** 分平台剖析为什么火、图文/视频节奏优缺点，给出零水印高质量重建方向。
-4. **反 AI 味北美地道口语 + 严格视觉质检**：内置去 AI 营销腔铁律与 4 项视觉质检关（绝不输出廉价粗糙色块卡，严防建筑屋脊变形和乱码）。
-5. **5 维爆款打分 + 周期换血 Diff + 网站更新 JSON**：支持批量打分与新旧两期对比换血（📈新晋放量 / 🔥常青 / 🆕观察 / 💀已停投），并支持 Google Drive 云盘中转。
+3. **结合实时调研重分析「当下流行广告形态与新版式」**：按 **Google Ads / Meta / Bing Native / TikTok** 分平台剖析为什么火、图文/视频节奏优缺点，并附 **3 图 × 2 角度实操测款计划**。
+4. **配套 5 套商业级 1:1 可换色/换字号 Figma 母版库**：内置 `Ad Master Tokens`（14 色 + 6 字号变量）与 Auto Layout，直接套用即可 10 秒改字换图换配色：
+   - **Figma 母版库直达：** https://www.figma.com/design/aTMRAGN1mxozeZGu7PxEs1
+   - `Master_01 / SearchPill_Minimal` (`1080×1080`) · `Master_02 / CyberPromo_Shield` (`1080×1080`) · `Master_03 / BeforeAfter_Split` (`1080×1080`) · `Master_04 / ZipQuote_Estimator` (`1080×1080`) · `Master_05 / GoogleDisplay_Wide` (`1200×628`)
+5. **反 AI 味北美地道口语 + 严格 4 项视觉质检 + 5 维换血 Diff**：内置去 AI 营销腔铁律与 4 项视觉质检关（绝不输出廉价色块卡，严防建筑屋脊变形），支持批量打分、新旧换血对比及网站 JSON 同步。
 
 覆盖三大结算线与九大主力品类：
 - **CPA（按付费/试用成交）**：`antivirus`、`adblock`、`drive`、`vpn`
@@ -24,12 +26,12 @@ ad-creative-scout-skill/
 ├── install.sh                                       # Mac/Linux 一键安装到 Antigravity 全局技能目录
 └── skills/
     └── ad-creative-scout/
-        ├── SKILL.md                                 # Antigravity 主技能指令（v2.0 一句话接单全套输出）
+        ├── SKILL.md                                 # Antigravity 主技能指令（v2.4 资深专家策略 + 5步透明流程）
         ├── references/
         │   ├── verticals-and-compliance.md          # CPA/CPL/CPI 9大品类、4大平台痛点矩阵与反AI口语铁律
-        │   ├── live-benchmarks-and-trends.md        # 真实在投Google Ads标杆库、当下流行形态、隐藏趋势雷达与视觉质检
+        │   ├── live-benchmarks-and-trends.md        # 真实在投Google Ads标杆库、流行形态、隐藏趋势雷达、4项质检与5套Figma母版库
         │   ├── scoring-and-diff.md                  # 5维打分细则、换血Diff规则、网站JSON与Creative_ID规范
-        │   └── chatgpt-instructions.md              # ChatGPT Custom GPT / Project v2.0 同步配置包
+        │   └── chatgpt-instructions.md              # ChatGPT Custom GPT / Project v2.4 同步配置包
         └── examples/
             └── us-roofing-cpl-example.md            # 美国屋顶维修 CPL 实战样例
 ```
@@ -46,7 +48,7 @@ cd ad-creative-scout-skill
 chmod +x install.sh && ./install.sh
 ```
 
-*(已安装老版本的同事：在仓库目录下运行 `git pull && ./install.sh` 即可一键升级到 v2.0！)*
+*(已安装老版本的同事：在仓库目录下运行 `git pull && ./install.sh` 即可一键升级到 v2.4！)*
 
 ### 方式二：在 ChatGPT 中安装（Custom GPT / ChatGPT Project）
 
