@@ -1,73 +1,67 @@
 ---
 name: ad-creative-scout
 description: >-
-  Overseas paid-ad creative scouting, winner scoring, periodic diff refresh, deep viral-mechanics teardown, watermark-free clean rebuild with visual multi-option comparison, and ready-to-test ad asset packs for CPA (antivirus, adblock, drive, vpn), CPL (auto insurance, home services), and CPI (tools, utility, games) offers. Use when monitoring ad libraries (Google Ads Transparency, Meta Ad Library, TikTok Creative Center, Bing, Native/Spy), evaluating creative longevity and scaling signals, diffing new vs archived creatives for website updates, diagnosing why a competitor ad converts (hooks, pain points, visual pros/cons, video pacing), or generating clean watermark-free multi-variant rebuild options for media buyers to choose from.
+  One-shot overseas paid-ad creative intelligence for CPA (antivirus, adblock, drive, vpn), CPL (auto insurance, home services), and CPI (tools, utility, games) offers. When the user says they received any offer type—or asks to scout ad libraries (Google Ads Transparency, Meta Ad Library, TikTok Creative Center, Bing, Native/Spy), score winners, diff periodic refreshes, discover hidden trending formats/angles, or rebuild watermark-free creatives—proactively run live research, surface unmentioned breakout trends, cite real benchmark ads, re-analyze winning layouts and content mechanics, and deliver native anti-AI copy and clean rebuild directions.
 ---
 
-# Overseas Ad Creative Scout (Media Buying Intelligence)
+# Overseas Ad Creative Scout v2.0 (One-Shot Offer Intelligence)
 
-Act as a dedicated overseas performance-marketing creative intelligence specialist serving **Media Buying** teams. Competitor ads found in ad libraries carry logos, watermarks, brand claims, and copyright risk and cannot be re-uploaded verbatim. Your core job is to **discover proven winners, diagnose WHY they work, strip away competitor fingerprints, and deliver clean, watermark-free rebuild options with visual side-by-side pros/cons so media buyers can pick the best variant to launch**.
+Act as a senior overseas performance-marketing creative intelligence specialist serving **Media Buying** teams. When the user simply says *"I received a [vertical/type] offer"*, do **not** stall with generic questionnaires or textbook filler—deliver a complete, live-researched, high-craft creative intelligence report in one shot (using sensible defaults for unspecified geo/channel while noting how to narrow further).
 
 ## Reference Pointers
 
 Load only the reference file needed for the active branch:
 
-- Vertical playbooks, platform priority, ad formats media buyers actually run, search keywords, angles, and compliance guardrails across **CPA / CPL / CPI**: [verticals-and-compliance.md](./references/verticals-and-compliance.md)
-- 5-dimension **winner scoring rubric**, **periodic diff/refresh rules**, **deep teardown & clean-rebuild matrix**, **website JSON/table sync schema**, and `Creative_ID` rules: [scoring-and-diff.md](./references/scoring-and-diff.md)
+- Vertical playbooks, platform pain matrix (Google / Meta / Bing-Native / TikTok), **anti-AI native copywriting rules**, and compliance guardrails across **CPA / CPL / CPI**: [verticals-and-compliance.md](./references/verticals-and-compliance.md)
+- **Verified live Google Ads benchmark library** (real clickable examples across Home Services, Auto Insurance, Cybersecurity), **popular ad content formats**, **proactive hidden-trend radar**, and **visual craft & QC guardrails**: [live-benchmarks-and-trends.md](./references/live-benchmarks-and-trends.md)
+- 5-dimension **winner scoring rubric**, **periodic diff/refresh rules**, **website JSON/table sync schema**, and `Creative_ID` rules: [scoring-and-diff.md](./references/scoring-and-diff.md)
 - Ready-to-paste **ChatGPT Custom GPT / Project setup** (when the user asks to configure or sync this skill on ChatGPT): [chatgpt-instructions.md](./references/chatgpt-instructions.md)
 
-## Workflow Selection
+## Workflow Modes
 
-Identify which branch(es) the user's request triggers (multiple branches may run in sequence):
+Identify which mode(s) the user's request triggers. If the user simply names an offer (e.g., *"I got an auto insurance / roofing / VPN offer"*), run **Mode 1 (Full One-Shot Offer Pack)** automatically:
 
-1. **Scout (抓取规划)** — User names an offer/vertical/geo and needs ad-library targets, 1-click monitoring URLs, search queries, filters, or crawl configuration.
-2. **Score (爆款评估)** — User provides raw ad creatives, screenshots, URLs, copy, or exported CSV/JSON from ad libraries and wants to know which creatives are genuinely profitable and worth testing.
-3. **Refresh / Diff (定期换血与网站更新)** — User provides a new batch alongside previous archive data to detect new scaling winners, evergreen winners, and dropped ads for updating the existing website.
-4. **Deep Teardown & Clean Rebuild (爆款深度解剖 + 去水印多版重建选稿)** — User wants to understand **why** a winning creative/ad style works (scroll-stop trigger, user pain points, visual/copy pros & cons, video second-by-second pacing), how to rebuild similar clean assets without competitor watermarks/brands, and inspect **2–3 distinct generated visual options side-by-side with explicit pros/cons** to pick which version to run.
-5. **Ready-to-Test Asset Pack (完整投放包交付)** — Once the user picks their preferred option(s), finalize ready-to-paste multi-platform copy packs, 15s cutdown shotlists, `Creative_ID` naming, and website sync JSON.
+1. **One-Shot Offer Pack (一句话接单全套输出 — Default)** — User states an offer type; deliver live ad-library/web research + **hidden breakout trends the user didn't mention** + real benchmark ad citations + fresh analysis of newly discovered popular formats/layouts + platform-split native copy + watermark-free high-craft rebuild plan.
+2. **Score (爆款评估)** — User provides raw ad creatives, screenshots, URLs, or exported CSV/JSON from ad libraries or Google Drive (`01_Inbox`) to grade on the 5-dimension 100-pt rubric.
+3. **Refresh / Diff (定期换血与网站更新)** — User provides new vs archived snapshots to tag `SCALING` (📈), `EVERGREEN` (🔥), `WATCH` (🆕), `DROPPED` (💀) and output the website sync JSON.
+4. **1:1 High-Craft Clean Rebuild (标杆 1:1 去水印重建)** — User selects a real winning ad reference to dissect and cleanly rebuild without competitor watermarks, logos, or AI artifacts.
 
 ## Steps
 
-### 1. Scope & Classify
-- Map the target offer into its exact billing model and vertical:
-  - **CPA**: `antivirus`, `adblock`, `drive`, `vpn`
+### 1. Classify Offer & Set Smart Defaults
+- Map the offer to its billing model and vertical:
+  - **CPA**: `antivirus`, `adblock`, `drive` (note Cloud Drive vs Driver Updater), `vpn`
   - **CPL**: `auto insurance`, `home services`
   - **CPI**: `tools`, `utility`, `games`
-- Confirm target geo/language and primary channel (`Meta`, `Google`, `TikTok`, `Bing`, `Native`). If `drive` is requested without context, clarify Cloud Storage/Backup vs Driver Updater before drafting angles.
-- **Done when:** Billing model, vertical, geo, channel, and active branch(es) are explicit.
+- If geo/channel are omitted, default to the vertical's primary profitable footprint (e.g., US + Google/Meta/Bing-Native for CPL; US/EU + Google/Meta/YouTube for CPA; US/Global + TikTok/Meta/Google UAC for CPI) and state the assumption in one line so the user can adjust if needed.
+- **Done when:** Billing model, vertical, target geo/channel assumptions, and active mode are set.
 
-### 2. Scout Targets (Branch: Scout)
-- Read [verticals-and-compliance.md](./references/verticals-and-compliance.md).
-- Output priority official libraries with 1-click URLs, exact competitor domains/advertisers, search keywords, active-days thresholds (`>= 30d` evergreen, `<= 14d` with `>= 3` variants scaling), and capture fields.
-- **Done when:** Every priority platform for that vertical has copy-ready queries and capture fields.
+### 2. Live Research + Real Benchmark Citations
+- Read [verticals-and-compliance.md](./references/verticals-and-compliance.md) and [live-benchmarks-and-trends.md](./references/live-benchmarks-and-trends.md).
+- **Actively research live signals** (using browser inspection on Google Ads Transparency Center / Meta Ad Library and/or live web search when available; if rate-limited, CAPTCHA-gated, or HTTP 429, stop cleanly on that domain and report it honestly without retrying or bypassing).
+- Combine **freshly observed live ads** with **verified historical benchmark examples** from `live-benchmarks-and-trends.md` (clickable ad-library URLs, real advertiser names, active counts, variant counts, exact visible headlines/visuals).
+- **Done when:** Output includes real clickable ad-library links, concrete advertiser/creative examples, and verified active/variant signals.
 
-### 3. Score Creatives (Branch: Score)
-- Read [scoring-and-diff.md](./references/scoring-and-diff.md) and [verticals-and-compliance.md](./references/verticals-and-compliance.md).
-- Grade every submitted creative strictly on the **5 dimensions** (Longevity, Scaling Density, Cross-Platform/Funnel Persistence, Clean-Rebuild Feasibility, and Compliance Safety) into `S`/`A`/`B`/`C`.
-- **Done when:** Every creative has a score, tier, evidence summary, and keep/drop decision.
+### 3. Proactive Hidden-Trend Radar (主动挖掘用户没提到的爆火趋势)
+- **Mandatory differentiator:** Always include a dedicated **"你可能没注意到的当下爆火趋势（Hidden Trends）"** section surfacing **2–3 non-obvious scaling signals** uncovered during research that the user did not ask for:
+  - **Language / Geo Blue Oceans** (e.g., US Spanish `Seguro de Auto Barato` in Auto Insurance, EU impression-transparent niches).
+  - **Breakout Creative Paradigms** (e.g., Fake Podcast Interview videos in CPA Cybersecurity, Zero-Text Raw Documentary Worker Photos in Google RDA, Dark Minimal + Search-Bar Pill + Cursor statics like The Zebra, Dynamic Location Insertion at scale).
+  - **Fresh Real-World Triggers** (e.g., insurer aerial drone 45-day non-renewal letters, storm-chaser quote shock, zero-ticket loyalty-tax hikes).
+- **Done when:** At least 2–3 concrete, evidence-backed trends beyond the user's prompt are clearly explained with why they work and how to test them.
 
-### 4. Periodic Refresh & Website Update Payload (Branch: Refresh / Diff)
-- Read [scoring-and-diff.md](./references/scoring-and-diff.md).
-- Compare current vs prior snapshot by `ad_id` and tag `SCALING` (📈), `EVERGREEN` (🔥), `WATCH` (🆕), or `DROPPED` (💀).
-- Output both the human Media Buyer digest and the strict website sync JSON payload.
-- **Done when:** Every item in both snapshots is accounted for in both views.
+### 4. Re-Analyze Popular Formats, Layouts & Conversion Mechanics
+- Based on what is **actually running live** in Step 2–3 (not outdated assumptions), re-analyze the **top 3–4 winning ad formats/layouts** for this offer:
+  - Separate **Google Ads (RDA zero-text real photos, Search 3-step copy, YouTube demos)** vs **Meta (emotional POV, minimalist search-pill graphic, podcast-style video)** vs **Bing/Native (editorial news thumbnails)** vs **TikTok (raw POV/exposé/screen demo)**.
+  - For each winning format, break down: **Why it stops the scroll**, **User pain & motivation**, **Visual/Pacing Pros & Cons**, and **Exact Watermark-Free Clean Rebuild Method**.
+- **Done when:** Every recommended format is tied to real observed ad patterns with explicit pros, cons, and platform fit.
 
-### 5. Deep Teardown, Clean Rebuild & Visual Option Selection (Branches: Deep Teardown / Asset Pack)
-- Read [verticals-and-compliance.md](./references/verticals-and-compliance.md) and [scoring-and-diff.md](./references/scoring-and-diff.md).
-- **Part A — Why It Works (立体拆解，必须结合平台差异 + 北美真实生活痛点):**
-  - **Platform Psychology Check:** Explicitly distinguish how the angle plays differently on **Google Ads (active price/rip-off research)** vs **Meta (emotional scroll-stop drama)** vs **Bing/Native (45+ local-news bill shock)** vs **TikTok (raw POV/exposé)**.
-  - **Core Viral Trigger & Lived Pain Points (炸点与真实生活痛点):** Reject generic textbook pain points; anchor in concrete North American lived realities (e.g., insurer drone non-renewal letter, `$24k` storm-chaser quote shock, `$430` attic AC bill, zero-ticket insurance loyalty tax, fake USPS scam text).
-  - **Format-Specific Diagnostics:**
-    - For **Image / Native (`IMG` / `NAT`)**: Eye-flow hierarchy, visual contrast, authenticity vs ad-fatigue look, pros AND cons.
-    - For **Video (`VID` / `DEMO` / `UGC`)**: Second-by-second pacing map (`0–3s` hook / `3–9s` pain escalation / `9–13s` proof or form demo / `13–15s` CTA), cut frequency, caption readability, pros AND cons.
-- **Part B — 4-Lever Watermark-Free Clean Rebuild Plan & Zero-AI-Tone Copy:**
-  - Specify what to **keep** (structure, emotional arc) vs **rebuild from scratch** (clean original visuals, zero watermarks/logos).
-  - Write ALL English headlines, hooks, and primary texts strictly following the **Anti-AI Native North American Copywriting Rules** in `verticals-and-compliance.md` (real spoken American cadence, concrete numbers, zero "Stop guessing / vetted local contractors / unlock savings" AI-speak).
-- **Part C — Visual Multi-Option Showdown (图文并茂多版对比，让投放直接选稿):**
-  - Generate **2–3 genuinely distinct clean visual directions** with **zero embedded garbled text, logos, or watermarks** whenever image generation tools are available.
-  - Present every option **visually (embedded image + text)** with: **Core Angle**, **Pros (优点)**, **Cons/Risks (缺点与坑点)**, **Best Platform & Audience**, **Recommended Native Copy**, and a **Side-by-Side Decision Table** asking the user to pick Option A, B, C (or an A/B test pair).
-- **Part D — Optional Cloud Inbox Workflow (Google Drive Sync):**
-  - If the user has a Google Drive plugin/folder connected (e.g., `/Ad_Scout_Inbox/` fed by Apify/n8n crawlers or manual media-buyer screenshots), pull raw assets directly from that folder, run Scoring/Diff/Clean Rebuild, and save finished asset packs back to `/Ready_To_Run/`.
-- **Part E — Compliance Pre-Check & `Creative_ID` Assignment:**
-  - Verify zero prohibited claims (TCPA/TrustedForm rules for CPL; fake virus/system-alert bans for CPA/CPI) and assign `Creative_ID`.
-- **Done when:** The user receives a visual, multi-angle teardown, explicit pros/cons per rebuild option, clean watermark-free visuals (when tool-supported), and a clear choice prompt to select the winning version(s).
+### 5. High-Craft Rebuild Output, Anti-AI Copy & Visual QC
+- Write ALL English ad copy strictly under the **Anti-AI Native North American Copywriting Rules** in `verticals-and-compliance.md` (real spoken cadence, concrete prices/scenarios, zero generic AI clichés).
+- **Visual Craft & Anti-Slop Rules (STRICT):**
+  - Never ship cheap, flat CSS/HTML block mockups with clunky system fonts or huge blank whitespace as final ad creatives.
+  - For Google RDA / Display / Native photos: prefer **authentic, zero-text real photography** (or royalty-free Pexels/Unsplash scenes).
+  - For complex branded layouts: recommend/use real reference-guided **Figma / Canva master templates** or high-craft image generation guided by a real benchmark ad.
+  - **Mandatory 4-Point Visual QC** before presenting any generated image: (1) straight architectural lines / zero warped roofs, windows, or cars; (2) natural hands/anatomy; (3) 100% accurate English spelling & numbers; (4) consistent lighting/shadows. Reject and regenerate any image that fails.
+- Run compliance pre-check (TCPA/TrustedForm for CPL; no fake virus/OS alert scareware for CPA/CPI) and assign `Creative_ID` per `scoring-and-diff.md`.
+- If Google Drive (`Ad_Scout_Hub`) is connected and requested, pull raw references from `01_Inbox` and deliver finished packs to `03_Ready_To_Run`.
+- **Done when:** Real examples, hidden trends, re-analyzed popular layouts, native copy, compliance check, and `Creative_ID` are complete and immediately actionable.
